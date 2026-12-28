@@ -394,7 +394,16 @@
     { "id": "12", "img": "@/assets/WhatsApp Image 2026-02-04 at 1.45.14 PM.jpeg", "height": 390 },
     { "id": "14", "img": "@/assets/WhatsApp Image 2026-02-04 at 1.45.15 PM.jpeg", "height": 400 },
     { "id": "13", "img": "@/assets/WhatsApp Image 2026-02-04 at 1.45.13 PM (1).jpeg", "height": 400 },
-    { "id": "6", "img": "@/assets/WhatsApp Image 2026-02-04 at 1.45.12 PM.jpeg", "height": 420 }
+    { "id": "6", "img": "@/assets/WhatsApp Image 2026-02-04 at 1.45.12 PM.jpeg", "height": 420 },
+    { "id": "1", "img": "@/assets/1.jpg", "height": 400 },
+    { "id": "2", "img": "@/assets/2.jpg", "height": 400 },
+    { "id": "3", "img": "@/assets/3.jpg", "height": 400 },
+    { "id": "reach", "img": "@/assets/reach.jpg", "height": 400 },
+    { "id": "15", "img": "@/assets/WhatsApp Image 2026-02-04 at 1.45.12 PM (1).jpeg", "height": 400 },
+    { "id": "16", "img": "@/assets/WhatsApp Image 2026-02-04 at 1.45.13 PM.jpeg", "height": 400 },
+    { "id": "17", "img": "@/assets/WhatsApp Image 2026-02-04 at 1.45.15 PM (1).jpeg", "height": 400 },
+    { "id": "18", "img": "@/assets/WhatsApp Image 2026-02-04 at 1.45.16 PM.jpeg", "height": 400 },
+    { "id": "19", "img": "@/assets/WhatsApp Image 2026-02-04 at 1.45.16 PM (1).jpeg", "height": 400 }
   ],
   "contact": {
     "title": "Get in Touch",
